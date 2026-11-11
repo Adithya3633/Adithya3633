@@ -1,36 +1,41 @@
- <div align="center">
+<div align="center">
 
-# Hi, I'm Adithya Vardhan Thota 👋
+# Adithya Vardhan Thota 👋
 
 ### Python Full Stack Developer | React.js | Django | REST APIs
 
 **2026 CSE Graduate · Open to Entry-Level Software Developer Opportunities**
 
+Motivated by building useful, responsive web applications and learning how to make them reliable from frontend to backend.
+
 <p>
   <a href="https://www.linkedin.com/in/adithya-vardhan-thota-126112310">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/Portfolio-Featured_Projects-6EE7B7?style=for-the-badge&logo=github&logoColor=181717" alt="Portfolio projects"/>
   </a>
   <a href="mailto:av748346@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Adithya3633">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6EE7B7&center=true&vCenter=true&width=650&lines=Building+web+applications+with+React+%2B+Django;Developing+REST+APIs+and+database-driven+applications;Learning%2C+building%2C+and+improving+every+day" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6EE7B7&center=true&vCenter=true&width=650&lines=Building+web+applications+with+React+%2B+Django;Creating+useful+full-stack+projects;Learning+and+growing+as+a+developer" alt="Building web applications with React and Django; creating useful full-stack projects; learning and growing as a developer"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## Profile
 
 - 🎓 Computer Science and Engineering graduate (2026) from Sir C. R. Reddy College of Engineering, Eluru, with a GPA of **8.33/10**.
 - 💻 Interested in developing responsive web applications using JavaScript, React.js, Python, and Django.
 - 🔗 Familiar with REST API development, database operations, JWT authentication, and role-based access control.
-- 🚀 Built projects including a full-stack CRM System and a personal finance management dashboard.
-- 📚 Continuously improving my programming, backend development, and problem-solving skills.
+- 🚀 Built projects including a full-stack CRM system and a personal finance management dashboard.
+- 📚 Continuously improving programming, backend development, and problem-solving skills.
 - 🎯 Seeking entry-level opportunities as a **Software Developer or Python Full Stack Developer**.
 - 📍 Bhimadole, Andhra Pradesh, India.
 
@@ -49,9 +54,9 @@
 | Tools & Platforms | Git, GitHub, VS Code, Postman, Vercel |
 | Concepts | JWT Authentication, Role-Based Access Control, CRUD Operations |
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects <a id="featured-projects"></a>
 
-### 1. CRM System — Customer Relationship Management
+### CRM System — Customer Relationship Management
 
 **Tech Stack:** React.js · Django · Django REST Framework · SQLite
 
@@ -71,7 +76,7 @@ A full-stack CRM application designed to manage leads, customers, sales activiti
   </a>
 </p>
 
-### 2. FinVault — Personal Finance Management Dashboard
+### FinVault — Personal Finance Management Dashboard
 
 **Tech Stack:** React.js · JavaScript (ES6+) · HTML5 · CSS3 · LocalStorage
 
@@ -107,8 +112,7 @@ A responsive personal finance dashboard for tracking income, expenses, budgets, 
 
 ## 🎓 Education
 
-**B.Tech — Computer Science and Engineering**
-
+**B.Tech — Computer Science and Engineering**  
 Sir C. R. Reddy College of Engineering, Eluru
 
 - **Graduation:** 2026
@@ -132,16 +136,17 @@ Sir C. R. Reddy College of Engineering, Eluru
 - Strengthening React.js and frontend development fundamentals.
 - Improving Python and Django REST API development skills.
 - Practicing SQL, debugging, and problem-solving.
-- Building practical projects to strengthen my software development skills.
+- Building practical projects to strengthen software development skills.
 
 ## 🤝 Let's Connect
 
-I'm open to entry-level software development opportunities, collaborative projects, and learning from other developers.
+Open to entry-level software development opportunities, collaborative projects, and learning from other developers.
 
 <p>
   <a href="mailto:av748346@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/adithya-vardhan-thota-126112310">LinkedIn</a> ·
-  <a href="https://github.com/Adithya3633">GitHub</a>
+  <a href="https://github.com/Adithya3633">GitHub</a> ·
+  <a href="#featured-projects">Portfolio projects</a>
 </p>
 
 <div align="center">
