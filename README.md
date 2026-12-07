@@ -12,8 +12,8 @@ Motivated by building useful, responsive web applications and learning how to ma
   <a href="https://www.linkedin.com/in/adithya-vardhan-thota-126112310">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/Portfolio-Featured_Projects-6EE7B7?style=for-the-badge&logo=github&logoColor=181717" alt="Portfolio projects"/>
+  <a href="https://portfolio-website-ten-gold-71.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Featured_Projects-6EE7B7?style=for-the-badge&logo=github&logoColor=181717" alt="Portfolio"/>
   </a>
   <a href="mailto:av748346@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
