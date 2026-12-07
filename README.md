@@ -146,7 +146,7 @@ Open to entry-level software development opportunities, collaborative projects, 
   <a href="mailto:av748346@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/adithya-vardhan-thota-126112310">LinkedIn</a> ·
   <a href="https://github.com/Adithya3633">GitHub</a> ·
-  <a href="#featured-projects">Portfolio projects</a>
+  <a href="https://portfolio-website-ten-gold-71.vercel.app/">Portfolio</a>
 </p>
 
 <div align="center">
